@@ -60,13 +60,5 @@ The office network was successfully designed and simulated using Cisco Packet Tr
 - Redundancy and Failover Design
 - Cloud Connectivity
 
-## Repository Contents
-```
-├── PacketTracer_File/
-├── Network_Diagrams/
-├── Configuration_Files/
-├── Screenshots/
-├── Documentation/
-└── README.md
-```
+
 
